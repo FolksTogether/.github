@@ -1,4 +1,4 @@
-# 🏕️ BuildCamp
+# 🤝 FolksTogether
 
 **A friendly community for people who build things and love open source.**
 Beginners, students and experienced developers are all welcome.
@@ -7,8 +7,8 @@ Beginners, students and experienced developers are all welcome.
 
 | Project | What it is | Status |
 |---|---|---|
-| [camp-bot](https://github.com/BuildCamp/camp-bot) | Our Discord bot, written in Rust | In progress |
-| buildcamp-site | The community website with our projects and members | Planned |
+| [folks-bot](https://github.com/FolksTogether/folks-bot) | Our Discord bot, written in Rust | In progress |
+| folkstogether-site | The community website with our projects and members | Planned |
 
 ## Get involved
 
